@@ -79,7 +79,7 @@ git push origin main
 
 ---
 
-### 💡 추가 팁: anuraghazra 스타일 깃허브 위젯 사용하기
+### 추가 팁: anuraghazra 스타일 깃허브 위젯 사용하기
 
 anuraghazra는 다양한 GitHub stats widget도 만든 사람이라서, 본인의 스타일을 잘 녹여넣으려면 아래 위젯들도 활용해보자.
 
